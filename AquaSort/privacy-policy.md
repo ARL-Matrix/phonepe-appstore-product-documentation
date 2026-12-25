@@ -1,0 +1,3 @@
+# AquaSort
+
+## Privacy Policy
